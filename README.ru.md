@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/header.svg?v=glass-original" alt="Kelw1n — C++, Swift, Python" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/header.svg?v=original-clean" alt="Kelw1n — C++, Swift, Python" width="100%"></p>
 
 <p align="center"><a href="https://github.com/Kelw1n/Kelw1n/blob/main/README.md">English</a> &nbsp; / &nbsp; <a href="https://github.com/Kelw1n/Kelw1n/blob/main/README.ru.md">Русский</a></p>
 
