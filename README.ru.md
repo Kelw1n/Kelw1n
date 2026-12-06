@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/header.svg?v=monochrome" alt="Kelw1n — C++, Swift, Python" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/header.svg?v=glass-original" alt="Kelw1n — C++, Swift, Python" width="100%"></p>
 
 <p align="center"><a href="https://github.com/Kelw1n/Kelw1n/blob/main/README.md">English</a> &nbsp; / &nbsp; <a href="https://github.com/Kelw1n/Kelw1n/blob/main/README.ru.md">Русский</a></p>
 
@@ -15,13 +15,13 @@
 ### Избранные проекты
 
 <p>
-<a href="https://github.com/404-upk/404-upk"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/upk-ru.svg?v=monochrome" alt="404-UPK" width="49%"></a>
-<a href="https://github.com/Kelw1n/STRAIN"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/strain-ru.svg?v=monochrome" alt="STRAIN" width="49%"></a>
+<a href="https://github.com/404-upk/404-upk"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/upk-ru.svg?v=glass-original" alt="404-UPK" width="49%"></a>
+<a href="https://github.com/Kelw1n/STRAIN"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/strain-ru.svg?v=glass-original" alt="STRAIN" width="49%"></a>
 </p>
 
 <p>
-<a href="https://github.com/Kelw1n/TweakGrid"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/tweakgrid-ru.svg?v=monochrome" alt="TweakGrid" width="49%"></a>
-<a href="https://github.com/Kelw1n/zapret-ui"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/zapret-ru.svg?v=monochrome" alt="Zapret UI" width="49%"></a>
+<a href="https://github.com/Kelw1n/TweakGrid"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/tweakgrid-ru.svg?v=glass-original" alt="TweakGrid" width="49%"></a>
+<a href="https://github.com/Kelw1n/zapret-ui"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/zapret-ru.svg?v=glass-original" alt="Zapret UI" width="49%"></a>
 </p>
 
 [Все публичные репозитории →](https://github.com/Kelw1n?tab=repositories&type=public)
