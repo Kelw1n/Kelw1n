@@ -4,19 +4,24 @@
 
 ### About me
 
-I write **C++, Swift, and Python**. I build applications and tools with attention to detail and usability.
+I write **C++, Swift, and Python**. My projects include desktop tools, mobile apps, and a college support platform.
 
 <p>
-<img src="https://img.shields.io/badge/C%2B%2B-17141b?style=flat-square&amp;logo=cplusplus&amp;logoColor=b6a6b6" alt="C++">
-<img src="https://img.shields.io/badge/Swift-17141b?style=flat-square&amp;logo=swift&amp;logoColor=b6a6b6" alt="Swift">
-<img src="https://img.shields.io/badge/Python-17141b?style=flat-square&amp;logo=python&amp;logoColor=b6a6b6" alt="Python">
+<img src="https://img.shields.io/badge/C%2B%2B-171717?style=flat-square&amp;logo=cplusplus&amp;logoColor=bcbcbc" alt="C++">
+<img src="https://img.shields.io/badge/Swift-171717?style=flat-square&amp;logo=swift&amp;logoColor=bcbcbc" alt="Swift">
+<img src="https://img.shields.io/badge/Python-171717?style=flat-square&amp;logo=python&amp;logoColor=bcbcbc" alt="Python">
 </p>
 
 ### Selected work
 
 <p>
-<a href="https://github.com/Kelw1n/TweakGrid"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/tweakgrid-en.svg" alt="TweakGrid — Windows tools, C++" width="49%"></a>
-<a href="https://github.com/Kelw1n/STRAIN"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/strain-en.svg" alt="STRAIN — fitness application" width="49%"></a>
+<a href="https://github.com/404-upk/404-upk"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/upk-en.svg" alt="404-UPK" width="49%"></a>
+<a href="https://github.com/Kelw1n/STRAIN"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/strain-en.svg" alt="STRAIN" width="49%"></a>
+</p>
+
+<p>
+<a href="https://github.com/Kelw1n/TweakGrid"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/tweakgrid-en.svg" alt="TweakGrid" width="49%"></a>
+<a href="https://github.com/Kelw1n/zapret-ui"><img src="https://raw.githubusercontent.com/Kelw1n/Kelw1n/main/assets/zapret-en.svg" alt="Zapret UI" width="49%"></a>
 </p>
 
 [Explore public repositories →](https://github.com/Kelw1n?tab=repositories&type=public)
