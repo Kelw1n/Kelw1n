@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-label="Kelw1n — C++, Swift, Python">
+<defs><radialGradient id="g"><stop stop-color="#371b28" stop-opacity=".65"/><stop offset="1" stop-color="#08090c" stop-opacity="0"/></radialGradient><linearGradient id="t" x2="1" y2="1"><stop stop-color="#faf7f8"/><stop offset="1" stop-color="#9e929c"/></linearGradient></defs>
+<rect width="1280" height="430" rx="24" fill="#08090c"/><rect x=".5" y=".5" width="1279" height="429" rx="24" fill="none" stroke="#222027"/>
+<ellipse cx="1000" cy="210" rx="360" ry="260" fill="url(#g)"/>
+<path d="M64 59H1216" stroke="#25202a"/><circle cx="66" cy="59" r="3" fill="#a3657e"/>
+<text x="64" y="104" font-family="Arial,sans-serif" font-size="13" letter-spacing="5" fill="#a092a1">SOFTWARE DEVELOPER</text>
+<text x="56" y="243" font-family="Arial,sans-serif" font-size="132" font-weight="700" letter-spacing="-8" fill="url(#t)">Kelw1n<tspan fill="#9c5c74">.</tspan></text>
+<text x="65" y="295" font-family="Arial,sans-serif" font-size="22" letter-spacing="1" fill="#a79ba8">C++ <tspan fill="#59414f">/</tspan> Swift <tspan fill="#59414f">/</tspan> Python</text>
+<g transform="translate(1004 188) scale(.88)"><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 10C-22-44-78-84-145-80C-132-22-93 14-45-5C-23-14-12-3 0 25C12-3 23-14 45-5C93 14 132-22 145-80C78-84 22-44 0 10Z" fill="#381720" stroke="#733447" stroke-width="3"/>
+<path d="M-11 20C-24 34-82 57-79 111C-77 141-58 159-43 169C-9 141-4 105-9 71C-16 108-22 126-40 129C-55 130-63 117-53 104C-35 77-23 51-11 20Z" fill="#5a2635" stroke="#77394c" stroke-width="2"/>
+<path d="M11 20C24 34 82 57 79 111C77 141 58 159 43 169C9 141 4 105 9 71C16 108 22 126 40 129C55 130 63 117 53 104C35 77 23 51 11 20Z" fill="#5a2635" stroke="#77394c" stroke-width="2"/>
+<path d="M-127-64C-85-62-49-43-24-9C-65-25-103-8-127-64ZM127-64C85-62 49-43 24-9C65-25 103-8 127-64Z" stroke="#9b5b71" stroke-width="2"/>
+<path d="M-136-78C-127-46-115-26-96-15M136-78C127-46 115-26 96-15M0 22C-8-9-13-25-22-38M0 22C8-9 13-25 22-38" stroke="#ad7389" stroke-opacity=".55" stroke-width="1.5"/>
+</g></g>
+<path d="M64 351H1216" stroke="#25202a"/>
+<text x="64" y="387" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#726976">CODE WITH INTENT.</text>
+<text x="1216" y="387" text-anchor="end" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#726976">EN / RU</text>
+</svg>
